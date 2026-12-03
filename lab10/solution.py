@@ -10,7 +10,8 @@ def rectangle(matrix: list[list[float]], row_start: int, row_stop: int, column_s
     return arr[row_start:row_stop, column_start:column_stop].tolist()
 
 def matrix_multiply(left: list[list[float]], right: list[list[float]]) -> list[list[float]]:
-    return np.array(left) @ np.array(right).tolist()
+    result_array = np.array(left) @ np.array(right)
+    return result_array.tolist()
 
 def transpose_matrix(matrix: list[list[float]]) -> list[list[float]]:
     return np.array(matrix).T.tolist()
