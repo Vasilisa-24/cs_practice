@@ -28,6 +28,7 @@ def get_top_group(totals_dict):
 def calc_average_check(records):
     if not records:
         return 0.0
+    
     return calc_total_revenue(records) / len(records)
 
 
