@@ -2,6 +2,7 @@ import csv
 
 def load_sales_data(filepath):
     records = []
+    
     with open(filepath, mode="r", encoding="utf-8") as file:
         reader = csv.DictReader(file)
         for row in reader:
