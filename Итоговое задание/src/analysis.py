@@ -111,7 +111,13 @@ def build_charts(records, by_month, by_category, charts_dir="charts"):
 
 
 def main():
-    records = load_sales_data("data/source.csv")
+    base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    csv_path = os.path.join(base_dir, "data", "source.csv")
+    answers_path = os.path.join(base_dir, "results", "answers.txt")
+    charts_path = os.path.join(base_dir, "charts")
+
+    records = load_sales_data(csv_path)
+
 
     row_count = len(records)
     total_rev = calc_total_revenue(records)
