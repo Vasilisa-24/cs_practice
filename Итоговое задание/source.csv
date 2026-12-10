@@ -1,0 +1,351 @@
+order_id,date,city,category,price,quantity,payment_method
+ORD-1001,2026-06-13,Rostov-on-Don,Books,803.05,1,Card
+ORD-1002,2026-06-23,Kazan,Home & Garden,7413.52,1,Card
+ORD-1003,2026-02-25,Rostov-on-Don,Sports,10760.54,3,Cash
+ORD-1004,2026-05-20,Moscow,Home & Garden,3915.74,4,Card
+ORD-1005,2026-06-28,Moscow,Clothing,2987.1,3,Card
+ORD-1006,2026-01-24,Moscow,Clothing,4054.83,1,Card
+ORD-1007,2026-04-28,Moscow,Food & Drinks,1449.16,2,Cash
+ORD-1008,2026-06-08,Yekaterinburg,Clothing,2796.0,1,Cash
+ORD-1009,2026-02-28,Kazan,Food & Drinks,3022.55,4,Online
+ORD-1010,2026-03-13,Moscow,Books,650.91,1,Cash
+ORD-1011,2026-03-10,Saint Petersburg,Sports,2678.14,2,Cash
+ORD-1012,2026-03-04,Rostov-on-Don,Clothing,9413.04,2,Cash
+ORD-1013,2026-02-26,Saint Petersburg,Books,1785.6,1,Card
+ORD-1014,2026-03-22,Moscow,Electronics,41482.01,2,Cash
+ORD-1015,2026-03-22,Rostov-on-Don,Home & Garden,10708.45,2,Card
+ORD-1016,2026-03-09,Rostov-on-Don,Books,1347.11,3,Online
+ORD-1017,2026-05-30,Moscow,Electronics,44900.27,2,Card
+ORD-1018,2026-01-13,Yekaterinburg,Electronics,10979.27,2,Cash
+ORD-1019,2026-01-17,Moscow,Sports,9222.82,1,Cash
+ORD-1020,2026-01-03,Saint Petersburg,Electronics,40333.93,3,Cash
+ORD-1021,2026-03-29,Rostov-on-Don,Home & Garden,5881.71,5,Cash
+ORD-1022,2026-03-09,Yekaterinburg,Books,1289.21,1,Cash
+ORD-1023,2026-03-18,Kazan,Home & Garden,3027.8,1,Card
+ORD-1024,2026-05-19,Yekaterinburg,Food & Drinks,3231.03,2,Online
+ORD-1025,2026-01-05,Rostov-on-Don,Clothing,9378.17,3,Card
+ORD-1026,2026-01-15,Rostov-on-Don,Home & Garden,1682.08,3,Card
+ORD-1027,2026-05-17,Kazan,Electronics,23748.94,2,Online
+ORD-1028,2026-05-16,Yekaterinburg,Home & Garden,3172.14,2,Cash
+ORD-1029,2026-06-26,Rostov-on-Don,Clothing,9459.74,2,Online
+ORD-1030,2026-05-13,Moscow,Clothing,1731.41,1,Cash
+ORD-1031,2026-02-28,Saint Petersburg,Electronics,33167.56,1,Card
+ORD-1032,2026-01-09,Kazan,Electronics,14139.19,2,Card
+ORD-1033,2026-05-19,Rostov-on-Don,Food & Drinks,2084.44,2,Online
+ORD-1034,2026-04-15,Rostov-on-Don,Electronics,21957.57,1,Online
+ORD-1035,2026-01-14,Saint Petersburg,Food & Drinks,524.78,1,Online
+ORD-1036,2026-01-28,Rostov-on-Don,Electronics,22668.85,1,Online
+ORD-1037,2026-04-29,Rostov-on-Don,Food & Drinks,1662.33,4,Cash
+ORD-1038,2026-01-26,Rostov-on-Don,Food & Drinks,2958.89,5,Card
+ORD-1039,2026-02-12,Moscow,Home & Garden,10484.08,4,Card
+ORD-1040,2026-04-08,Rostov-on-Don,Clothing,8890.1,3,Online
+ORD-1041,2026-04-19,Saint Petersburg,Books,1799.22,2,Online
+ORD-1042,2026-02-09,Rostov-on-Don,Electronics,6868.57,3,Card
+ORD-1043,2026-03-22,Rostov-on-Don,Sports,9797.03,4,Card
+ORD-1044,2026-01-15,Yekaterinburg,Electronics,12025.91,2,Cash
+ORD-1045,2026-03-02,Moscow,Food & Drinks,2079.93,2,Card
+ORD-1046,2026-06-08,Rostov-on-Don,Sports,10826.24,1,Online
+ORD-1047,2026-02-22,Saint Petersburg,Clothing,3404.6,1,Cash
+ORD-1048,2026-03-18,Moscow,Food & Drinks,3287.92,1,Cash
+ORD-1049,2026-05-25,Yekaterinburg,Electronics,13132.75,1,Online
+ORD-1050,2026-01-18,Yekaterinburg,Clothing,2509.3,3,Cash
+ORD-1051,2026-03-19,Saint Petersburg,Food & Drinks,2358.12,1,Cash
+ORD-1052,2026-03-18,Yekaterinburg,Electronics,40064.14,1,Card
+ORD-1053,2026-05-22,Rostov-on-Don,Clothing,2948.23,1,Cash
+ORD-1054,2026-06-12,Kazan,Home & Garden,3612.56,4,Card
+ORD-1055,2026-01-24,Saint Petersburg,Books,431.56,1,Card
+ORD-1056,2026-06-13,Yekaterinburg,Electronics,22394.34,3,Cash
+ORD-1057,2026-01-03,Rostov-on-Don,Food & Drinks,2480.36,1,Card
+ORD-1058,2026-04-05,Saint Petersburg,Electronics,9661.54,1,Card
+ORD-1059,2026-04-02,Rostov-on-Don,Clothing,2053.19,3,Online
+ORD-1060,2026-06-08,Kazan,Food & Drinks,981.23,1,Card
+ORD-1061,2026-04-16,Rostov-on-Don,Books,964.54,4,Cash
+ORD-1062,2026-03-05,Rostov-on-Don,Books,549.98,4,Online
+ORD-1063,2026-02-26,Rostov-on-Don,Food & Drinks,1353.87,3,Card
+ORD-1064,2026-02-27,Rostov-on-Don,Electronics,17794.61,4,Online
+ORD-1065,2026-03-31,Saint Petersburg,Clothing,9343.54,2,Card
+ORD-1066,2026-01-30,Yekaterinburg,Clothing,6018.89,5,Card
+ORD-1067,2026-01-28,Saint Petersburg,Clothing,7727.35,1,Cash
+ORD-1068,2026-01-30,Moscow,Home & Garden,3652.89,3,Card
+ORD-1069,2026-05-14,Yekaterinburg,Home & Garden,8857.62,3,Cash
+ORD-1070,2026-02-20,Moscow,Electronics,31401.63,1,Online
+ORD-1071,2026-06-19,Kazan,Sports,6455.32,1,Online
+ORD-1072,2026-03-25,Moscow,Clothing,2256.49,1,Online
+ORD-1073,2026-06-23,Kazan,Electronics,27548.76,1,Card
+ORD-1074,2026-03-19,Moscow,Home & Garden,7295.83,2,Online
+ORD-1075,2026-04-24,Moscow,Electronics,23664.04,4,Cash
+ORD-1076,2026-02-13,Saint Petersburg,Clothing,6709.99,2,Card
+ORD-1077,2026-03-02,Saint Petersburg,Clothing,2852.78,1,Card
+ORD-1078,2026-05-02,Saint Petersburg,Books,1192.52,4,Cash
+ORD-1079,2026-02-19,Saint Petersburg,Clothing,4517.12,1,Cash
+ORD-1080,2026-01-02,Yekaterinburg,Food & Drinks,3122.04,3,Card
+ORD-1081,2026-02-15,Kazan,Sports,9165.07,2,Card
+ORD-1082,2026-04-27,Rostov-on-Don,Home & Garden,6748.68,2,Online
+ORD-1083,2026-04-24,Saint Petersburg,Sports,9828.84,3,Cash
+ORD-1084,2026-04-25,Yekaterinburg,Books,1228.15,1,Card
+ORD-1085,2026-06-13,Rostov-on-Don,Books,1246.5,1,Online
+ORD-1086,2026-01-20,Saint Petersburg,Clothing,3987.53,4,Card
+ORD-1087,2026-02-05,Rostov-on-Don,Clothing,2468.28,1,Online
+ORD-1088,2026-04-15,Moscow,Home & Garden,1497.38,3,Online
+ORD-1089,2026-05-30,Yekaterinburg,Electronics,40166.6,2,Online
+ORD-1090,2026-01-02,Yekaterinburg,Clothing,4436.89,4,Online
+ORD-1091,2026-05-18,Kazan,Home & Garden,7556.43,1,Card
+ORD-1092,2026-03-11,Moscow,Electronics,18113.25,2,Online
+ORD-1093,2026-02-12,Kazan,Food & Drinks,3436.38,2,Online
+ORD-1094,2026-06-01,Saint Petersburg,Electronics,30531.36,1,Online
+ORD-1095,2026-02-16,Rostov-on-Don,Clothing,2956.78,1,Online
+ORD-1096,2026-03-13,Kazan,Books,816.7,1,Card
+ORD-1097,2026-05-19,Rostov-on-Don,Food & Drinks,939.93,1,Cash
+ORD-1098,2026-01-11,Kazan,Food & Drinks,857.89,1,Card
+ORD-1099,2026-03-03,Rostov-on-Don,Sports,10805.5,1,Cash
+ORD-1100,2026-03-07,Kazan,Electronics,29093.52,3,Card
+ORD-1101,2026-02-11,Yekaterinburg,Electronics,5539.98,1,Cash
+ORD-1102,2026-04-07,Moscow,Sports,2753.94,2,Cash
+ORD-1103,2026-03-04,Rostov-on-Don,Books,1923.04,2,Card
+ORD-1104,2026-05-25,Kazan,Clothing,4755.54,1,Cash
+ORD-1105,2026-06-15,Moscow,Books,1871.31,1,Online
+ORD-1106,2026-06-12,Yekaterinburg,Home & Garden,2513.5,1,Cash
+ORD-1107,2026-06-16,Rostov-on-Don,Books,1345.62,2,Online
+ORD-1108,2026-06-01,Rostov-on-Don,Food & Drinks,2941.41,1,Online
+ORD-1109,2026-03-04,Kazan,Home & Garden,8283.71,1,Online
+ORD-1110,2026-03-25,Rostov-on-Don,Electronics,36812.21,1,Cash
+ORD-1111,2026-06-29,Yekaterinburg,Home & Garden,6586.23,1,Card
+ORD-1112,2026-04-15,Moscow,Books,1627.63,2,Online
+ORD-1113,2026-04-25,Kazan,Electronics,13474.65,2,Online
+ORD-1114,2026-06-19,Saint Petersburg,Home & Garden,6746.33,1,Cash
+ORD-1115,2026-05-21,Moscow,Sports,5970.12,1,Card
+ORD-1116,2026-02-19,Moscow,Books,2109.12,2,Card
+ORD-1117,2026-02-25,Kazan,Clothing,6093.57,3,Cash
+ORD-1118,2026-03-14,Yekaterinburg,Books,898.06,1,Online
+ORD-1119,2026-01-04,Saint Petersburg,Electronics,6343.39,1,Online
+ORD-1120,2026-06-28,Yekaterinburg,Sports,13921.07,1,Card
+ORD-1121,2026-05-27,Moscow,Home & Garden,4615.91,5,Online
+ORD-1122,2026-05-03,Rostov-on-Don,Electronics,24415.74,2,Cash
+ORD-1123,2026-01-14,Rostov-on-Don,Books,2105.88,1,Card
+ORD-1124,2026-01-31,Saint Petersburg,Clothing,6147.85,2,Cash
+ORD-1125,2026-04-08,Moscow,Home & Garden,10433.87,5,Online
+ORD-1126,2026-05-26,Saint Petersburg,Sports,13711.47,4,Card
+ORD-1127,2026-06-10,Rostov-on-Don,Sports,4091.44,1,Card
+ORD-1128,2026-02-10,Rostov-on-Don,Home & Garden,7450.69,1,Card
+ORD-1129,2026-03-15,Saint Petersburg,Sports,8991.52,2,Online
+ORD-1130,2026-06-10,Saint Petersburg,Books,715.97,1,Card
+ORD-1131,2026-06-15,Rostov-on-Don,Clothing,2380.56,1,Online
+ORD-1132,2026-06-02,Kazan,Home & Garden,4032.44,1,Cash
+ORD-1133,2026-03-19,Saint Petersburg,Food & Drinks,1851.56,2,Card
+ORD-1134,2026-06-03,Rostov-on-Don,Home & Garden,4410.0,1,Card
+ORD-1135,2026-02-28,Yekaterinburg,Books,1414.12,5,Cash
+ORD-1136,2026-03-10,Saint Petersburg,Books,674.1,2,Online
+ORD-1137,2026-03-13,Rostov-on-Don,Sports,11973.95,2,Card
+ORD-1138,2026-05-01,Moscow,Clothing,6762.11,4,Online
+ORD-1139,2026-04-16,Saint Petersburg,Clothing,9045.11,3,Cash
+ORD-1140,2026-01-10,Moscow,Clothing,3883.17,5,Online
+ORD-1141,2026-05-12,Kazan,Electronics,39709.38,2,Card
+ORD-1142,2026-02-18,Moscow,Sports,9725.14,1,Card
+ORD-1143,2026-02-22,Rostov-on-Don,Electronics,16165.18,4,Online
+ORD-1144,2026-02-01,Rostov-on-Don,Sports,14688.68,3,Online
+ORD-1145,2026-05-22,Rostov-on-Don,Clothing,3065.02,3,Card
+ORD-1146,2026-04-29,Yekaterinburg,Sports,4040.52,4,Online
+ORD-1147,2026-05-11,Saint Petersburg,Clothing,5204.75,2,Online
+ORD-1148,2026-05-22,Rostov-on-Don,Electronics,28774.79,3,Card
+ORD-1149,2026-01-18,Rostov-on-Don,Books,1117.64,4,Cash
+ORD-1150,2026-03-10,Kazan,Clothing,3678.01,2,Cash
+ORD-1151,2026-05-06,Yekaterinburg,Home & Garden,6224.62,1,Cash
+ORD-1152,2026-04-07,Moscow,Clothing,2765.81,2,Cash
+ORD-1153,2026-04-09,Rostov-on-Don,Books,430.75,3,Cash
+ORD-1154,2026-04-08,Moscow,Sports,15042.33,5,Online
+ORD-1155,2026-01-10,Rostov-on-Don,Food & Drinks,1295.58,1,Online
+ORD-1156,2026-01-26,Moscow,Home & Garden,8891.37,1,Cash
+ORD-1157,2026-02-09,Rostov-on-Don,Books,840.29,2,Online
+ORD-1158,2026-06-16,Rostov-on-Don,Clothing,6797.17,2,Online
+ORD-1159,2026-06-10,Saint Petersburg,Books,1963.91,1,Card
+ORD-1160,2026-03-02,Saint Petersburg,Food & Drinks,3491.51,3,Online
+ORD-1161,2026-01-26,Kazan,Sports,3158.37,1,Online
+ORD-1162,2026-01-08,Rostov-on-Don,Books,892.73,1,Card
+ORD-1163,2026-03-04,Moscow,Home & Garden,9676.22,1,Card
+ORD-1164,2026-06-06,Yekaterinburg,Sports,5473.69,4,Card
+ORD-1165,2026-03-01,Moscow,Clothing,3319.21,1,Online
+ORD-1166,2026-03-15,Saint Petersburg,Electronics,22390.06,1,Cash
+ORD-1167,2026-03-18,Saint Petersburg,Home & Garden,3601.1,3,Card
+ORD-1168,2026-04-09,Kazan,Electronics,19945.25,1,Online
+ORD-1169,2026-06-29,Moscow,Food & Drinks,2372.16,1,Cash
+ORD-1170,2026-06-25,Kazan,Food & Drinks,3205.04,3,Online
+ORD-1171,2026-02-28,Saint Petersburg,Clothing,6483.93,2,Cash
+ORD-1172,2026-06-18,Saint Petersburg,Electronics,8435.14,2,Card
+ORD-1173,2026-03-21,Kazan,Electronics,19276.88,1,Online
+ORD-1174,2026-03-25,Kazan,Electronics,9852.47,2,Online
+ORD-1175,2026-05-16,Moscow,Clothing,2565.72,4,Online
+ORD-1176,2026-03-17,Kazan,Clothing,2155.91,5,Card
+ORD-1177,2026-02-27,Yekaterinburg,Sports,17669.05,5,Cash
+ORD-1178,2026-04-04,Rostov-on-Don,Clothing,3395.01,1,Online
+ORD-1179,2026-06-22,Kazan,Clothing,4362.51,2,Online
+ORD-1180,2026-01-28,Saint Petersburg,Home & Garden,7738.92,4,Online
+ORD-1181,2026-06-06,Rostov-on-Don,Electronics,37866.14,4,Online
+ORD-1182,2026-06-16,Moscow,Electronics,42823.59,1,Online
+ORD-1183,2026-01-30,Rostov-on-Don,Food & Drinks,647.69,2,Cash
+ORD-1184,2026-06-28,Yekaterinburg,Clothing,7360.83,1,Online
+ORD-1185,2026-06-17,Rostov-on-Don,Home & Garden,5370.9,5,Card
+ORD-1186,2026-06-26,Moscow,Home & Garden,11446.22,4,Card
+ORD-1187,2026-06-25,Moscow,Food & Drinks,2327.93,1,Online
+ORD-1188,2026-02-18,Yekaterinburg,Food & Drinks,2919.83,1,Card
+ORD-1189,2026-06-14,Saint Petersburg,Food & Drinks,366.91,1,Card
+ORD-1190,2026-05-25,Rostov-on-Don,Books,1375.28,2,Card
+ORD-1191,2026-03-26,Kazan,Books,1452.57,1,Card
+ORD-1192,2026-02-03,Saint Petersburg,Books,553.36,4,Card
+ORD-1193,2026-01-04,Moscow,Books,1439.38,1,Online
+ORD-1194,2026-01-14,Rostov-on-Don,Home & Garden,2072.87,1,Online
+ORD-1195,2026-04-03,Moscow,Electronics,24905.47,4,Card
+ORD-1196,2026-06-18,Moscow,Home & Garden,11597.09,1,Online
+ORD-1197,2026-04-13,Moscow,Electronics,33352.25,1,Card
+ORD-1198,2026-03-24,Saint Petersburg,Electronics,15638.15,2,Cash
+ORD-1199,2026-03-25,Moscow,Sports,6365.81,2,Online
+ORD-1200,2026-01-26,Kazan,Electronics,31015.87,4,Cash
+ORD-1201,2026-02-25,Moscow,Food & Drinks,1565.58,3,Online
+ORD-1202,2026-04-17,Kazan,Clothing,3793.95,1,Card
+ORD-1203,2026-06-25,Yekaterinburg,Electronics,38186.76,1,Card
+ORD-1204,2026-04-06,Kazan,Home & Garden,7368.41,2,Online
+ORD-1205,2026-06-21,Rostov-on-Don,Clothing,6722.33,3,Cash
+ORD-1206,2026-01-14,Yekaterinburg,Sports,7302.16,2,Card
+ORD-1207,2026-02-09,Saint Petersburg,Clothing,2098.21,3,Online
+ORD-1208,2026-01-30,Kazan,Home & Garden,9840.88,3,Cash
+ORD-1209,2026-06-07,Saint Petersburg,Home & Garden,7620.74,2,Cash
+ORD-1210,2026-03-10,Rostov-on-Don,Clothing,7528.0,4,Online
+ORD-1211,2026-01-02,Rostov-on-Don,Electronics,31122.46,1,Cash
+ORD-1212,2026-06-12,Yekaterinburg,Electronics,25984.55,1,Online
+ORD-1213,2026-03-29,Rostov-on-Don,Clothing,3892.38,4,Cash
+ORD-1214,2026-01-22,Yekaterinburg,Electronics,35054.65,1,Card
+ORD-1215,2026-03-11,Moscow,Home & Garden,7599.25,1,Card
+ORD-1216,2026-05-12,Rostov-on-Don,Home & Garden,3972.36,2,Online
+ORD-1217,2026-05-15,Saint Petersburg,Electronics,20508.17,2,Card
+ORD-1218,2026-02-22,Moscow,Electronics,10058.01,1,Online
+ORD-1219,2026-01-31,Rostov-on-Don,Books,675.04,1,Cash
+ORD-1220,2026-02-28,Moscow,Books,1841.47,1,Cash
+ORD-1221,2026-01-11,Moscow,Home & Garden,1672.06,1,Online
+ORD-1222,2026-05-27,Moscow,Sports,6277.0,1,Online
+ORD-1223,2026-02-13,Kazan,Sports,15228.43,4,Card
+ORD-1224,2026-04-22,Kazan,Clothing,6087.63,2,Online
+ORD-1225,2026-03-21,Kazan,Clothing,7666.68,1,Cash
+ORD-1226,2026-01-30,Moscow,Electronics,35937.24,1,Cash
+ORD-1227,2026-02-07,Rostov-on-Don,Electronics,12489.51,2,Cash
+ORD-1228,2026-01-20,Rostov-on-Don,Books,1264.12,3,Cash
+ORD-1229,2026-04-25,Saint Petersburg,Food & Drinks,2321.87,5,Online
+ORD-1230,2026-06-10,Moscow,Home & Garden,6051.92,2,Online
+ORD-1231,2026-06-01,Rostov-on-Don,Home & Garden,4276.57,2,Card
+ORD-1232,2026-04-05,Kazan,Electronics,39502.13,4,Cash
+ORD-1233,2026-06-02,Moscow,Home & Garden,7008.34,3,Card
+ORD-1234,2026-04-26,Yekaterinburg,Home & Garden,2908.28,2,Cash
+ORD-1235,2026-02-08,Yekaterinburg,Home & Garden,9882.83,3,Cash
+ORD-1236,2026-01-22,Moscow,Electronics,14533.62,1,Online
+ORD-1237,2026-05-15,Moscow,Electronics,19600.51,1,Online
+ORD-1238,2026-03-28,Saint Petersburg,Electronics,30050.91,1,Online
+ORD-1239,2026-01-25,Saint Petersburg,Clothing,3291.57,4,Cash
+ORD-1240,2026-02-08,Moscow,Sports,3833.57,1,Cash
+ORD-1241,2026-06-28,Saint Petersburg,Electronics,33207.78,1,Cash
+ORD-1242,2026-04-07,Saint Petersburg,Clothing,2260.69,3,Cash
+ORD-1243,2026-06-25,Yekaterinburg,Electronics,31653.47,2,Card
+ORD-1244,2026-04-03,Moscow,Food & Drinks,1327.72,3,Card
+ORD-1245,2026-02-27,Yekaterinburg,Electronics,16479.58,3,Cash
+ORD-1246,2026-05-19,Kazan,Food & Drinks,324.57,1,Cash
+ORD-1247,2026-02-03,Saint Petersburg,Electronics,11824.26,2,Cash
+ORD-1248,2026-02-12,Kazan,Electronics,19254.13,3,Online
+ORD-1249,2026-06-06,Moscow,Books,1180.52,2,Online
+ORD-1250,2026-05-01,Yekaterinburg,Electronics,31971.43,2,Online
+ORD-1251,2026-04-29,Kazan,Books,1280.38,1,Card
+ORD-1252,2026-02-21,Kazan,Electronics,14625.13,2,Online
+ORD-1253,2026-05-22,Yekaterinburg,Sports,10012.5,1,Card
+ORD-1254,2026-02-11,Rostov-on-Don,Food & Drinks,686.25,1,Card
+ORD-1255,2026-04-26,Yekaterinburg,Food & Drinks,1569.16,1,Online
+ORD-1256,2026-03-02,Moscow,Electronics,13593.82,1,Card
+ORD-1257,2026-06-16,Moscow,Electronics,6051.28,4,Online
+ORD-1258,2026-06-28,Kazan,Books,1217.85,2,Card
+ORD-1259,2026-01-05,Rostov-on-Don,Books,1365.29,3,Cash
+ORD-1260,2026-04-19,Rostov-on-Don,Clothing,3699.55,1,Online
+ORD-1261,2026-06-13,Kazan,Home & Garden,2041.61,4,Cash
+ORD-1262,2026-05-18,Rostov-on-Don,Home & Garden,3509.71,1,Online
+ORD-1263,2026-01-01,Saint Petersburg,Clothing,4657.51,2,Card
+ORD-1264,2026-05-15,Yekaterinburg,Electronics,25805.41,2,Cash
+ORD-1265,2026-05-22,Rostov-on-Don,Food & Drinks,343.66,1,Online
+ORD-1266,2026-03-06,Kazan,Clothing,1760.74,1,Cash
+ORD-1267,2026-06-10,Rostov-on-Don,Sports,13985.2,1,Online
+ORD-1268,2026-05-20,Moscow,Sports,15201.33,2,Cash
+ORD-1269,2026-05-03,Saint Petersburg,Books,466.74,3,Online
+ORD-1270,2026-01-10,Moscow,Electronics,12578.53,1,Online
+ORD-1271,2026-05-12,Moscow,Books,1225.79,1,Cash
+ORD-1272,2026-02-18,Moscow,Food & Drinks,357.75,2,Online
+ORD-1273,2026-02-01,Kazan,Home & Garden,5280.24,1,Online
+ORD-1274,2026-03-28,Yekaterinburg,Home & Garden,6372.26,4,Cash
+ORD-1275,2026-03-10,Kazan,Sports,2802.3,2,Card
+ORD-1276,2026-05-20,Moscow,Electronics,17780.76,1,Online
+ORD-1277,2026-06-04,Saint Petersburg,Electronics,22478.29,1,Cash
+ORD-1278,2026-04-01,Saint Petersburg,Home & Garden,7962.06,3,Card
+ORD-1279,2026-01-20,Saint Petersburg,Clothing,5458.61,3,Card
+ORD-1280,2026-01-08,Rostov-on-Don,Sports,14391.65,1,Card
+ORD-1281,2026-03-02,Kazan,Clothing,4377.69,2,Cash
+ORD-1282,2026-02-09,Saint Petersburg,Food & Drinks,1427.64,3,Cash
+ORD-1283,2026-02-05,Moscow,Clothing,6591.35,1,Card
+ORD-1284,2026-01-07,Kazan,Home & Garden,5134.26,2,Online
+ORD-1285,2026-03-08,Saint Petersburg,Electronics,29281.03,2,Online
+ORD-1286,2026-02-21,Rostov-on-Don,Food & Drinks,1691.74,4,Online
+ORD-1287,2026-01-23,Kazan,Food & Drinks,3455.7,2,Cash
+ORD-1288,2026-01-17,Saint Petersburg,Clothing,3689.64,1,Cash
+ORD-1289,2026-06-29,Saint Petersburg,Books,1291.2,1,Card
+ORD-1290,2026-02-05,Rostov-on-Don,Home & Garden,4842.04,2,Online
+ORD-1291,2026-05-22,Rostov-on-Don,Food & Drinks,416.97,1,Cash
+ORD-1292,2026-05-03,Moscow,Books,1873.18,1,Online
+ORD-1293,2026-06-14,Rostov-on-Don,Home & Garden,6594.43,1,Cash
+ORD-1294,2026-06-13,Saint Petersburg,Books,588.71,2,Card
+ORD-1295,2026-02-01,Moscow,Clothing,2544.33,4,Card
+ORD-1296,2026-03-30,Yekaterinburg,Home & Garden,3981.34,1,Card
+ORD-1297,2026-06-12,Yekaterinburg,Clothing,6387.69,2,Card
+ORD-1298,2026-05-09,Saint Petersburg,Sports,11080.67,1,Cash
+ORD-1299,2026-06-04,Moscow,Food & Drinks,335.94,4,Card
+ORD-1300,2026-01-12,Yekaterinburg,Books,839.61,1,Cash
+ORD-1301,2026-04-17,Saint Petersburg,Electronics,40504.37,2,Cash
+ORD-1302,2026-03-19,Moscow,Books,1617.23,1,Card
+ORD-1303,2026-06-26,Rostov-on-Don,Home & Garden,6223.61,1,Cash
+ORD-1304,2026-02-06,Moscow,Sports,13614.3,4,Online
+ORD-1305,2026-02-03,Kazan,Home & Garden,1989.26,1,Card
+ORD-1306,2026-03-10,Moscow,Electronics,6549.51,4,Cash
+ORD-1307,2026-04-18,Rostov-on-Don,Food & Drinks,727.01,1,Cash
+ORD-1308,2026-03-22,Rostov-on-Don,Electronics,44836.76,2,Online
+ORD-1309,2026-05-08,Rostov-on-Don,Food & Drinks,1867.97,5,Card
+ORD-1310,2026-05-30,Moscow,Electronics,24543.22,4,Cash
+ORD-1311,2026-06-22,Moscow,Home & Garden,10288.33,1,Online
+ORD-1312,2026-04-04,Kazan,Clothing,4524.83,2,Card
+ORD-1313,2026-04-03,Saint Petersburg,Electronics,24922.35,3,Online
+ORD-1314,2026-06-09,Saint Petersburg,Electronics,43990.85,1,Online
+ORD-1315,2026-05-23,Yekaterinburg,Books,718.26,2,Cash
+ORD-1316,2026-01-11,Rostov-on-Don,Electronics,17988.15,2,Online
+ORD-1317,2026-02-08,Saint Petersburg,Home & Garden,4473.22,2,Card
+ORD-1318,2026-04-11,Yekaterinburg,Books,903.58,1,Cash
+ORD-1319,2026-05-17,Moscow,Home & Garden,6118.8,1,Online
+ORD-1320,2026-06-22,Rostov-on-Don,Clothing,3753.73,4,Cash
+ORD-1321,2026-06-11,Rostov-on-Don,Home & Garden,11631.19,3,Cash
+ORD-1322,2026-05-28,Rostov-on-Don,Electronics,23958.18,2,Cash
+ORD-1323,2026-06-08,Kazan,Clothing,8019.79,1,Cash
+ORD-1324,2026-06-29,Rostov-on-Don,Electronics,17204.55,1,Cash
+ORD-1325,2026-02-22,Moscow,Books,2052.96,4,Cash
+ORD-1326,2026-01-16,Saint Petersburg,Home & Garden,7081.93,5,Online
+ORD-1327,2026-05-15,Moscow,Food & Drinks,1716.89,2,Cash
+ORD-1328,2026-04-01,Saint Petersburg,Food & Drinks,2446.46,3,Online
+ORD-1329,2026-06-06,Moscow,Food & Drinks,1120.72,1,Online
+ORD-1330,2026-03-15,Saint Petersburg,Sports,9568.55,2,Cash
+ORD-1331,2026-03-12,Moscow,Home & Garden,6883.74,4,Online
+ORD-1332,2026-03-30,Yekaterinburg,Books,887.34,1,Cash
+ORD-1333,2026-01-21,Moscow,Home & Garden,3672.17,2,Card
+ORD-1334,2026-05-18,Rostov-on-Don,Home & Garden,3842.16,1,Cash
+ORD-1335,2026-05-31,Rostov-on-Don,Electronics,41159.96,1,Card
+ORD-1336,2026-01-14,Rostov-on-Don,Clothing,5120.95,2,Card
+ORD-1337,2026-01-02,Yekaterinburg,Food & Drinks,721.21,2,Online
+ORD-1338,2026-05-03,Saint Petersburg,Books,881.4,1,Card
+ORD-1339,2026-01-23,Saint Petersburg,Clothing,7331.1,4,Card
+ORD-1340,2026-02-14,Moscow,Books,2077.76,1,Online
+ORD-1341,2026-05-07,Rostov-on-Don,Books,1963.74,1,Card
+ORD-1342,2026-01-03,Moscow,Sports,16819.5,1,Online
+ORD-1343,2026-06-14,Saint Petersburg,Home & Garden,11311.88,4,Online
+ORD-1344,2026-03-11,Rostov-on-Don,Electronics,11081.02,2,Online
+ORD-1345,2026-02-17,Rostov-on-Don,Clothing,3648.7,2,Card
+ORD-1346,2026-02-14,Saint Petersburg,Sports,8190.59,1,Online
+ORD-1347,2026-01-23,Moscow,Electronics,44258.25,2,Card
+ORD-1348,2026-01-02,Rostov-on-Don,Clothing,7456.18,5,Online
+ORD-1349,2026-05-30,Kazan,Electronics,30974.18,2,Card
+ORD-1350,2026-06-20,Rostov-on-Don,Clothing,4564.96,2,Cash
